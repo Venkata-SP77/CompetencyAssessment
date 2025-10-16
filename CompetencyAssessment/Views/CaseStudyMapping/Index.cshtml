@@ -1,0 +1,40 @@
+﻿@model DLCompetencyAssessments.Model.CaseStudyMappingViewModel
+
+<h2>Case Study Mapping</h2>
+
+<form asp-action="LoadCaseStudies" method="post">
+    <div class="form-group">
+        <label>Select Assessment</label>
+        <select asp-for="AssessmentId" asp-items="@(new SelectList(ViewData["Assessments"] as List<SelectListItem>, "Value", "Text"))" class="form-control"></select>
+    </div>
+    <button type="submit" class="btn btn-primary">Load Case Studies</button>
+</form>
+
+@if (Model.CaseStudies != null && Model.CaseStudies.Any())
+{
+    <form asp-action="SaveMapping" method="post">
+        <input type="hidden" asp-for="AssessmentId" />
+        <table class="table table-bordered mt-3">
+            <thead>
+                <tr>
+                    <th>Select</th>
+                    <th>Case Study</th>
+                </tr>
+            </thead>
+            <tbody>
+                @for (int i = 0; i < Model.CaseStudies.Count; i++)
+                {
+                    <tr>
+                        <td>
+                            <input asp-for="@Model.CaseStudies[i].IsSelected" type="checkbox" />
+                            <input type="hidden" asp-for="@Model.CaseStudies[i].CaseStudyId" />
+                            <input type="hidden" asp-for="@Model.CaseStudies[i].CaseStudyText" />
+                        </td>
+                        <td>@Model.CaseStudies[i].CaseStudyText</td>
+                    </tr>
+                }
+            </tbody>
+        </table>
+        <button type="submit" class="btn btn-success">Save Mapping</button>
+    </form>
+}

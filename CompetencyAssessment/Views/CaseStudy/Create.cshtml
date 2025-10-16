@@ -1,0 +1,61 @@
+﻿@model DLCompetencyAssessments.Model.CaseStudyViewModel
+
+<h2>Create Case Study</h2>
+
+@if (ViewBag.Message != null)
+{
+    <div class="alert alert-success">
+        @ViewBag.Message
+    </div>
+}
+
+
+<form asp-action="Create" method="post">
+    <div>
+        <label>Assessment</label>
+        <select asp-for="AssessmentId" asp-items="@(ViewData["Assessments"] as List<SelectListItem>)">
+            <option value="">-- Select Assessment --</option>
+        </select>
+    </div>
+
+    <div>
+        <label>Case Study</label>
+        <textarea asp-for="CaseStudyText" rows="4" cols="50"></textarea>
+    </div>
+
+    <div>
+        <label>Solution 1</label>
+        <input asp-for="Solution1" />
+        <select asp-for="Solution1CompetencyId" asp-items="@(ViewData["Competencies"] as List<SelectListItem>)">
+            <option value="">-- Select Competency --</option>
+        </select>
+    </div>
+
+    <div>
+        <label>Solution 2</label>
+        <input asp-for="Solution2" />
+        <select asp-for="Solution2CompetencyId" asp-items="@(ViewData["Competencies"] as List<SelectListItem>)">
+            <option value="">-- Select Competency --</option>
+        </select>
+    </div>
+
+    <div>
+        <label>Solution 3</label>
+        <input asp-for="Solution3" />
+        <select asp-for="Solution3CompetencyId" asp-items="@(ViewData["Competencies"] as List<SelectListItem>)">
+            <option value="">-- Select Competency --</option>
+        </select>
+    </div>
+
+    <div>
+        <label>Solution 4</label>
+        <input asp-for="Solution4" />
+        <select asp-for="Solution4CompetencyId" asp-items="@(ViewData["Competencies"] as List<SelectListItem>)">
+            <option value="">-- Select Competency --</option>
+        </select>
+    </div>
+    <button type="submit">Save</button>
+
+    @Html.ValidationSummary(false, "", new { @class = "text-danger" })
+
+</form>

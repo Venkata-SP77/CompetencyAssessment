@@ -1,0 +1,100 @@
+﻿@model IEnumerable<DLCompetencyAssessments.Model.CaseStudy>
+
+@{
+    ViewData["Title"] = "ReviewList";
+}
+
+<h1>ReviewList</h1>
+
+<p>
+    <a asp-action="Create">Create New</a>
+</p>
+<table class="table">
+    <thead>
+        <tr>
+            <th>
+                @Html.DisplayNameFor(model => model.AssessmentId)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.CaseStudyText)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.Solution1)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.Solution1CompetencyId)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.Solution2)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.Solution2CompetencyId)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.Solution3)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.Solution3CompetencyId)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.Solution4)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.Solution4CompetencyId)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.IsReviewed)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.ReviewComment)
+            </th>
+            <th></th>
+        </tr>
+    </thead>
+    <tbody>
+@foreach (var item in Model) {
+        <tr>
+            <td>
+                @Html.DisplayFor(modelItem => item.AssessmentId)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.CaseStudyText)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.Solution1)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.Solution1CompetencyId)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.Solution2)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.Solution2CompetencyId)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.Solution3)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.Solution3CompetencyId)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.Solution4)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.Solution4CompetencyId)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.IsReviewed)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.ReviewComment)
+            </td>
+            <td>
+                    <a asp-action="Review" asp-route-id="@item.Id" class="btn btn-primary">Review</a>
+
+            </td>
+        </tr>
+}
+    </tbody>
+</table>

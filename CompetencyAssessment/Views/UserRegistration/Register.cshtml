@@ -1,0 +1,46 @@
+﻿@model DLCompetencyAssessments.Model.RegisterViewModel
+
+@{
+    ViewData["Title"] = "User Registration";
+}
+
+<h1>User Register</h1>
+
+<h4>UserDetail</h4>
+<form asp-action="Register" method="post">
+    <div>
+        <label>User ID</label>
+        <input asp-for="UserID" />
+    </div>
+    <div>
+        <label>Name</label>
+        <input asp-for="Name" />
+    </div>
+    <div>
+        <label>Emp ID</label>
+        <input asp-for="EmpID" />
+    </div>
+    <div>
+        <label>Email</label>
+        <input asp-for="Email" />
+    </div>
+    <div>
+        <label>Designation ID</label>
+        <input asp-for="DesignationID" />
+    </div>
+    <div>
+        <label>Is Active</label>
+        <input asp-for="IsActive" type="checkbox" />
+    </div>
+    <div>
+        <button type="submit">Register</button>
+    </div>
+</form>
+
+<div>
+    <a asp-action="List">Back to List</a>
+</div>
+
+<!-- Add validation summary so you see errors -->
+<div asp-validation-summary="All" class="text-danger"></div>
+

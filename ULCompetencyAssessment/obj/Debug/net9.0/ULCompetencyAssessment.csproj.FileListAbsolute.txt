@@ -1,0 +1,14 @@
+C:\Users\venka\source\repos\CompetencyAssessment\ULCompetencyAssessment\bin\Debug\net9.0\ULCompetencyAssessment.deps.json
+C:\Users\venka\source\repos\CompetencyAssessment\ULCompetencyAssessment\bin\Debug\net9.0\ULCompetencyAssessment.dll
+C:\Users\venka\source\repos\CompetencyAssessment\ULCompetencyAssessment\bin\Debug\net9.0\ULCompetencyAssessment.pdb
+C:\Users\venka\source\repos\CompetencyAssessment\ULCompetencyAssessment\obj\Debug\net9.0\ULCompetencyAssessment.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\venka\source\repos\CompetencyAssessment\ULCompetencyAssessment\obj\Debug\net9.0\ULCompetencyAssessment.AssemblyInfoInputs.cache
+C:\Users\venka\source\repos\CompetencyAssessment\ULCompetencyAssessment\obj\Debug\net9.0\ULCompetencyAssessment.AssemblyInfo.cs
+C:\Users\venka\source\repos\CompetencyAssessment\ULCompetencyAssessment\obj\Debug\net9.0\ULCompetencyAssessment.csproj.CoreCompileInputs.cache
+C:\Users\venka\source\repos\CompetencyAssessment\ULCompetencyAssessment\obj\Debug\net9.0\ULCompetencyAssessment.dll
+C:\Users\venka\source\repos\CompetencyAssessment\ULCompetencyAssessment\obj\Debug\net9.0\refint\ULCompetencyAssessment.dll
+C:\Users\venka\source\repos\CompetencyAssessment\ULCompetencyAssessment\obj\Debug\net9.0\ULCompetencyAssessment.pdb
+C:\Users\venka\source\repos\CompetencyAssessment\ULCompetencyAssessment\obj\Debug\net9.0\ref\ULCompetencyAssessment.dll
+C:\Users\venka\source\repos\CompetencyAssessment\ULCompetencyAssessment\bin\Debug\net9.0\ULCompetencyAssessment.runtimeconfig.json
+C:\Users\venka\source\repos\CompetencyAssessment\ULCompetencyAssessment\obj\Debug\net9.0\ULCompetencyAssessment.genruntimeconfig.cache
+C:\Users\venka\source\repos\CompetencyAssessment\ULCompetencyAssessment\obj\Debug\net9.0\ULCompetencyAssessment.csproj.AssemblyReference.cache

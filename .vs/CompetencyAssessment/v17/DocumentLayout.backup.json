@@ -1,0 +1,865 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\venka\\source\\repos\\CompetencyAssessment\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{135FF1AC-D9CE-4523-B939-3427F0B5CCEA}|CompetencyAssessment\\CompetencyAssessment.csproj|c:\\users\\venka\\source\\repos\\competencyassessment\\competencyassessment\\controllers\\casestudymappingcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{135FF1AC-D9CE-4523-B939-3427F0B5CCEA}|CompetencyAssessment\\CompetencyAssessment.csproj|solutionrelative:competencyassessment\\controllers\\casestudymappingcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{135FF1AC-D9CE-4523-B939-3427F0B5CCEA}|CompetencyAssessment\\CompetencyAssessment.csproj|c:\\users\\venka\\source\\repos\\competencyassessment\\competencyassessment\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{135FF1AC-D9CE-4523-B939-3427F0B5CCEA}|CompetencyAssessment\\CompetencyAssessment.csproj|solutionrelative:competencyassessment\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{135FF1AC-D9CE-4523-B939-3427F0B5CCEA}|CompetencyAssessment\\CompetencyAssessment.csproj|c:\\users\\venka\\source\\repos\\competencyassessment\\competencyassessment\\views\\casestudymapping\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{135FF1AC-D9CE-4523-B939-3427F0B5CCEA}|CompetencyAssessment\\CompetencyAssessment.csproj|solutionrelative:competencyassessment\\views\\casestudymapping\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B14205AD-A246-457A-B1C5-916F6EB506AB}|DLCompetencyAssessments\\DLCompetencyAssessments.csproj|c:\\users\\venka\\source\\repos\\competencyassessment\\dlcompetencyassessments\\model\\casestudymappingviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B14205AD-A246-457A-B1C5-916F6EB506AB}|DLCompetencyAssessments\\DLCompetencyAssessments.csproj|solutionrelative:dlcompetencyassessments\\model\\casestudymappingviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\venka\\source\\repos\\CompetencyAssessment\\DLCompetencyAssessments\\Migrations\\20250905010845_AddAssessmentCaseStudyMapAndFixCaseStudy.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:DLCompetencyAssessments\\Migrations\\20250905010845_AddAssessmentCaseStudyMapAndFixCaseStudy.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B14205AD-A246-457A-B1C5-916F6EB506AB}|DLCompetencyAssessments\\DLCompetencyAssessments.csproj|c:\\users\\venka\\source\\repos\\competencyassessment\\dlcompetencyassessments\\model\\usercontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B14205AD-A246-457A-B1C5-916F6EB506AB}|DLCompetencyAssessments\\DLCompetencyAssessments.csproj|solutionrelative:dlcompetencyassessments\\model\\usercontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B14205AD-A246-457A-B1C5-916F6EB506AB}|DLCompetencyAssessments\\DLCompetencyAssessments.csproj|c:\\users\\venka\\source\\repos\\competencyassessment\\dlcompetencyassessments\\model\\casestudy.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B14205AD-A246-457A-B1C5-916F6EB506AB}|DLCompetencyAssessments\\DLCompetencyAssessments.csproj|solutionrelative:dlcompetencyassessments\\model\\casestudy.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B14205AD-A246-457A-B1C5-916F6EB506AB}|DLCompetencyAssessments\\DLCompetencyAssessments.csproj|c:\\users\\venka\\source\\repos\\competencyassessment\\dlcompetencyassessments\\model\\userdetail.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B14205AD-A246-457A-B1C5-916F6EB506AB}|DLCompetencyAssessments\\DLCompetencyAssessments.csproj|solutionrelative:dlcompetencyassessments\\model\\userdetail.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B14205AD-A246-457A-B1C5-916F6EB506AB}|DLCompetencyAssessments\\DLCompetencyAssessments.csproj|c:\\users\\venka\\source\\repos\\competencyassessment\\dlcompetencyassessments\\model\\assessmentcasestudymap.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B14205AD-A246-457A-B1C5-916F6EB506AB}|DLCompetencyAssessments\\DLCompetencyAssessments.csproj|solutionrelative:dlcompetencyassessments\\model\\assessmentcasestudymap.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B14205AD-A246-457A-B1C5-916F6EB506AB}|DLCompetencyAssessments\\DLCompetencyAssessments.csproj|c:\\users\\venka\\source\\repos\\competencyassessment\\dlcompetencyassessments\\dlrepository\\dluserdetails.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B14205AD-A246-457A-B1C5-916F6EB506AB}|DLCompetencyAssessments\\DLCompetencyAssessments.csproj|solutionrelative:dlcompetencyassessments\\dlrepository\\dluserdetails.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B14205AD-A246-457A-B1C5-916F6EB506AB}|DLCompetencyAssessments\\DLCompetencyAssessments.csproj|c:\\users\\venka\\source\\repos\\competencyassessment\\dlcompetencyassessments\\model\\casestudyviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B14205AD-A246-457A-B1C5-916F6EB506AB}|DLCompetencyAssessments\\DLCompetencyAssessments.csproj|solutionrelative:dlcompetencyassessments\\model\\casestudyviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B14205AD-A246-457A-B1C5-916F6EB506AB}|DLCompetencyAssessments\\DLCompetencyAssessments.csproj|c:\\users\\venka\\source\\repos\\competencyassessment\\dlcompetencyassessments\\dlcompetencyassessments.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{B14205AD-A246-457A-B1C5-916F6EB506AB}|DLCompetencyAssessments\\DLCompetencyAssessments.csproj|solutionrelative:dlcompetencyassessments\\dlcompetencyassessments.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{135FF1AC-D9CE-4523-B939-3427F0B5CCEA}|CompetencyAssessment\\CompetencyAssessment.csproj|c:\\users\\venka\\source\\repos\\competencyassessment\\competencyassessment\\controllers\\reviewcasestudycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{135FF1AC-D9CE-4523-B939-3427F0B5CCEA}|CompetencyAssessment\\CompetencyAssessment.csproj|solutionrelative:competencyassessment\\controllers\\reviewcasestudycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{135FF1AC-D9CE-4523-B939-3427F0B5CCEA}|CompetencyAssessment\\CompetencyAssessment.csproj|c:\\users\\venka\\source\\repos\\competencyassessment\\competencyassessment\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{135FF1AC-D9CE-4523-B939-3427F0B5CCEA}|CompetencyAssessment\\CompetencyAssessment.csproj|solutionrelative:competencyassessment\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B14205AD-A246-457A-B1C5-916F6EB506AB}|DLCompetencyAssessments\\DLCompetencyAssessments.csproj|c:\\users\\venka\\source\\repos\\competencyassessment\\dlcompetencyassessments\\model\\reviewcasestudyviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B14205AD-A246-457A-B1C5-916F6EB506AB}|DLCompetencyAssessments\\DLCompetencyAssessments.csproj|solutionrelative:dlcompetencyassessments\\model\\reviewcasestudyviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{135FF1AC-D9CE-4523-B939-3427F0B5CCEA}|CompetencyAssessment\\CompetencyAssessment.csproj|c:\\users\\venka\\source\\repos\\competencyassessment\\competencyassessment\\competencyassessment.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{135FF1AC-D9CE-4523-B939-3427F0B5CCEA}|CompetencyAssessment\\CompetencyAssessment.csproj|solutionrelative:competencyassessment\\competencyassessment.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D12551AA-7A78-46B7-BC7B-8CF7249292B2}|ULCompetencyAssessment\\ULCompetencyAssessment.csproj|c:\\users\\venka\\source\\repos\\competencyassessment\\ulcompetencyassessment\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D12551AA-7A78-46B7-BC7B-8CF7249292B2}|ULCompetencyAssessment\\ULCompetencyAssessment.csproj|solutionrelative:ulcompetencyassessment\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{135FF1AC-D9CE-4523-B939-3427F0B5CCEA}|CompetencyAssessment\\CompetencyAssessment.csproj|c:\\users\\venka\\source\\repos\\competencyassessment\\competencyassessment\\views\\reviewcasestudy\\reviewedit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{135FF1AC-D9CE-4523-B939-3427F0B5CCEA}|CompetencyAssessment\\CompetencyAssessment.csproj|solutionrelative:competencyassessment\\views\\reviewcasestudy\\reviewedit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{135FF1AC-D9CE-4523-B939-3427F0B5CCEA}|CompetencyAssessment\\CompetencyAssessment.csproj|c:\\users\\venka\\source\\repos\\competencyassessment\\competencyassessment\\views\\reviewcasestudy\\reviewlist.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{135FF1AC-D9CE-4523-B939-3427F0B5CCEA}|CompetencyAssessment\\CompetencyAssessment.csproj|solutionrelative:competencyassessment\\views\\reviewcasestudy\\reviewlist.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{135FF1AC-D9CE-4523-B939-3427F0B5CCEA}|CompetencyAssessment\\CompetencyAssessment.csproj|c:\\users\\venka\\source\\repos\\competencyassessment\\competencyassessment\\controllers\\casestudycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{135FF1AC-D9CE-4523-B939-3427F0B5CCEA}|CompetencyAssessment\\CompetencyAssessment.csproj|solutionrelative:competencyassessment\\controllers\\casestudycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{135FF1AC-D9CE-4523-B939-3427F0B5CCEA}|CompetencyAssessment\\CompetencyAssessment.csproj|c:\\users\\venka\\source\\repos\\competencyassessment\\competencyassessment\\controllers\\userregistrationcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{135FF1AC-D9CE-4523-B939-3427F0B5CCEA}|CompetencyAssessment\\CompetencyAssessment.csproj|solutionrelative:competencyassessment\\controllers\\userregistrationcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D12551AA-7A78-46B7-BC7B-8CF7249292B2}|ULCompetencyAssessment\\ULCompetencyAssessment.csproj|c:\\users\\venka\\source\\repos\\competencyassessment\\ulcompetencyassessment\\utility_competencyassessment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D12551AA-7A78-46B7-BC7B-8CF7249292B2}|ULCompetencyAssessment\\ULCompetencyAssessment.csproj|solutionrelative:ulcompetencyassessment\\utility_competencyassessment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{135FF1AC-D9CE-4523-B939-3427F0B5CCEA}|CompetencyAssessment\\CompetencyAssessment.csproj|c:\\users\\venka\\source\\repos\\competencyassessment\\competencyassessment\\controllers\\changepasswordcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{135FF1AC-D9CE-4523-B939-3427F0B5CCEA}|CompetencyAssessment\\CompetencyAssessment.csproj|solutionrelative:competencyassessment\\controllers\\changepasswordcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{135FF1AC-D9CE-4523-B939-3427F0B5CCEA}|CompetencyAssessment\\CompetencyAssessment.csproj|c:\\users\\venka\\source\\repos\\competencyassessment\\competencyassessment\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{135FF1AC-D9CE-4523-B939-3427F0B5CCEA}|CompetencyAssessment\\CompetencyAssessment.csproj|solutionrelative:competencyassessment\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{135FF1AC-D9CE-4523-B939-3427F0B5CCEA}|CompetencyAssessment\\CompetencyAssessment.csproj|c:\\users\\venka\\source\\repos\\competencyassessment\\competencyassessment\\views\\userdetails\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{135FF1AC-D9CE-4523-B939-3427F0B5CCEA}|CompetencyAssessment\\CompetencyAssessment.csproj|solutionrelative:competencyassessment\\views\\userdetails\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{135FF1AC-D9CE-4523-B939-3427F0B5CCEA}|CompetencyAssessment\\CompetencyAssessment.csproj|c:\\users\\venka\\source\\repos\\competencyassessment\\competencyassessment\\views\\shared\\mylayout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{135FF1AC-D9CE-4523-B939-3427F0B5CCEA}|CompetencyAssessment\\CompetencyAssessment.csproj|solutionrelative:competencyassessment\\views\\shared\\mylayout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{135FF1AC-D9CE-4523-B939-3427F0B5CCEA}|CompetencyAssessment\\CompetencyAssessment.csproj|c:\\users\\venka\\source\\repos\\competencyassessment\\competencyassessment\\views\\casestudy\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{135FF1AC-D9CE-4523-B939-3427F0B5CCEA}|CompetencyAssessment\\CompetencyAssessment.csproj|solutionrelative:competencyassessment\\views\\casestudy\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B14205AD-A246-457A-B1C5-916F6EB506AB}|DLCompetencyAssessments\\DLCompetencyAssessments.csproj|c:\\users\\venka\\source\\repos\\competencyassessment\\dlcompetencyassessments\\model\\assessmentdetail.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B14205AD-A246-457A-B1C5-916F6EB506AB}|DLCompetencyAssessments\\DLCompetencyAssessments.csproj|solutionrelative:dlcompetencyassessments\\model\\assessmentdetail.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B14205AD-A246-457A-B1C5-916F6EB506AB}|DLCompetencyAssessments\\DLCompetencyAssessments.csproj|c:\\users\\venka\\source\\repos\\competencyassessment\\dlcompetencyassessments\\model\\competencydetail.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B14205AD-A246-457A-B1C5-916F6EB506AB}|DLCompetencyAssessments\\DLCompetencyAssessments.csproj|solutionrelative:dlcompetencyassessments\\model\\competencydetail.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B14205AD-A246-457A-B1C5-916F6EB506AB}|DLCompetencyAssessments\\DLCompetencyAssessments.csproj|c:\\users\\venka\\source\\repos\\competencyassessment\\dlcompetencyassessments\\model\\loginviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B14205AD-A246-457A-B1C5-916F6EB506AB}|DLCompetencyAssessments\\DLCompetencyAssessments.csproj|solutionrelative:dlcompetencyassessments\\model\\loginviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{135FF1AC-D9CE-4523-B939-3427F0B5CCEA}|CompetencyAssessment\\CompetencyAssessment.csproj|c:\\users\\venka\\source\\repos\\competencyassessment\\competencyassessment\\views\\changepassword\\change.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{135FF1AC-D9CE-4523-B939-3427F0B5CCEA}|CompetencyAssessment\\CompetencyAssessment.csproj|solutionrelative:competencyassessment\\views\\changepassword\\change.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B14205AD-A246-457A-B1C5-916F6EB506AB}|DLCompetencyAssessments\\DLCompetencyAssessments.csproj|c:\\users\\venka\\source\\repos\\competencyassessment\\dlcompetencyassessments\\model\\changepasswordviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B14205AD-A246-457A-B1C5-916F6EB506AB}|DLCompetencyAssessments\\DLCompetencyAssessments.csproj|solutionrelative:dlcompetencyassessments\\model\\changepasswordviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B14205AD-A246-457A-B1C5-916F6EB506AB}|DLCompetencyAssessments\\DLCompetencyAssessments.csproj|c:\\users\\venka\\source\\repos\\competencyassessment\\dlcompetencyassessments\\migrations\\20250818220658_sixth.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B14205AD-A246-457A-B1C5-916F6EB506AB}|DLCompetencyAssessments\\DLCompetencyAssessments.csproj|solutionrelative:dlcompetencyassessments\\migrations\\20250818220658_sixth.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{135FF1AC-D9CE-4523-B939-3427F0B5CCEA}|CompetencyAssessment\\CompetencyAssessment.csproj|c:\\users\\venka\\source\\repos\\competencyassessment\\competencyassessment\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{135FF1AC-D9CE-4523-B939-3427F0B5CCEA}|CompetencyAssessment\\CompetencyAssessment.csproj|solutionrelative:competencyassessment\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{135FF1AC-D9CE-4523-B939-3427F0B5CCEA}|CompetencyAssessment\\CompetencyAssessment.csproj|c:\\users\\venka\\source\\repos\\competencyassessment\\competencyassessment\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{135FF1AC-D9CE-4523-B939-3427F0B5CCEA}|CompetencyAssessment\\CompetencyAssessment.csproj|solutionrelative:competencyassessment\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{135FF1AC-D9CE-4523-B939-3427F0B5CCEA}|CompetencyAssessment\\CompetencyAssessment.csproj|c:\\users\\venka\\source\\repos\\competencyassessment\\competencyassessment\\views\\account\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{135FF1AC-D9CE-4523-B939-3427F0B5CCEA}|CompetencyAssessment\\CompetencyAssessment.csproj|solutionrelative:competencyassessment\\views\\account\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{135FF1AC-D9CE-4523-B939-3427F0B5CCEA}|CompetencyAssessment\\CompetencyAssessment.csproj|c:\\users\\venka\\source\\repos\\competencyassessment\\competencyassessment\\views\\userregistration\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{135FF1AC-D9CE-4523-B939-3427F0B5CCEA}|CompetencyAssessment\\CompetencyAssessment.csproj|solutionrelative:competencyassessment\\views\\userregistration\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{135FF1AC-D9CE-4523-B939-3427F0B5CCEA}|CompetencyAssessment\\CompetencyAssessment.csproj|c:\\users\\venka\\source\\repos\\competencyassessment\\competencyassessment\\views\\userregistration\\list.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{135FF1AC-D9CE-4523-B939-3427F0B5CCEA}|CompetencyAssessment\\CompetencyAssessment.csproj|solutionrelative:competencyassessment\\views\\userregistration\\list.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{135FF1AC-D9CE-4523-B939-3427F0B5CCEA}|CompetencyAssessment\\CompetencyAssessment.csproj|c:\\users\\venka\\source\\repos\\competencyassessment\\competencyassessment\\views\\userregistration\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{135FF1AC-D9CE-4523-B939-3427F0B5CCEA}|CompetencyAssessment\\CompetencyAssessment.csproj|solutionrelative:competencyassessment\\views\\userregistration\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{135FF1AC-D9CE-4523-B939-3427F0B5CCEA}|CompetencyAssessment\\CompetencyAssessment.csproj|c:\\users\\venka\\source\\repos\\competencyassessment\\competencyassessment\\controllers\\userdetailscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{135FF1AC-D9CE-4523-B939-3427F0B5CCEA}|CompetencyAssessment\\CompetencyAssessment.csproj|solutionrelative:competencyassessment\\controllers\\userdetailscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B14205AD-A246-457A-B1C5-916F6EB506AB}|DLCompetencyAssessments\\DLCompetencyAssessments.csproj|c:\\users\\venka\\source\\repos\\competencyassessment\\dlcompetencyassessments\\model\\registerviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B14205AD-A246-457A-B1C5-916F6EB506AB}|DLCompetencyAssessments\\DLCompetencyAssessments.csproj|solutionrelative:dlcompetencyassessments\\model\\registerviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B14205AD-A246-457A-B1C5-916F6EB506AB}|DLCompetencyAssessments\\DLCompetencyAssessments.csproj|c:\\users\\venka\\source\\repos\\competencyassessment\\dlcompetencyassessments\\dlabstract\\idluserdetails.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B14205AD-A246-457A-B1C5-916F6EB506AB}|DLCompetencyAssessments\\DLCompetencyAssessments.csproj|solutionrelative:dlcompetencyassessments\\dlabstract\\idluserdetails.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{135FF1AC-D9CE-4523-B939-3427F0B5CCEA}|CompetencyAssessment\\CompetencyAssessment.csproj|c:\\users\\venka\\source\\repos\\competencyassessment\\competencyassessment\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{135FF1AC-D9CE-4523-B939-3427F0B5CCEA}|CompetencyAssessment\\CompetencyAssessment.csproj|solutionrelative:competencyassessment\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{135FF1AC-D9CE-4523-B939-3427F0B5CCEA}|CompetencyAssessment\\CompetencyAssessment.csproj|c:\\users\\venka\\source\\repos\\competencyassessment\\competencyassessment\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{135FF1AC-D9CE-4523-B939-3427F0B5CCEA}|CompetencyAssessment\\CompetencyAssessment.csproj|solutionrelative:competencyassessment\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2BD68AF8-D4F8-49F4-B552-E2C3CD434CEF}|DLCompetencyAssessment\\BLCompetencyAssessment.csproj|c:\\users\\venka\\source\\repos\\competencyassessment\\dlcompetencyassessment\\blcassessment\\blcabusiness\\blusermanagement.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2BD68AF8-D4F8-49F4-B552-E2C3CD434CEF}|DLCompetencyAssessment\\BLCompetencyAssessment.csproj|solutionrelative:dlcompetencyassessment\\blcassessment\\blcabusiness\\blusermanagement.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2BD68AF8-D4F8-49F4-B552-E2C3CD434CEF}|DLCompetencyAssessment\\BLCompetencyAssessment.csproj|c:\\users\\venka\\source\\repos\\competencyassessment\\dlcompetencyassessment\\blcompetencyassessment.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{2BD68AF8-D4F8-49F4-B552-E2C3CD434CEF}|DLCompetencyAssessment\\BLCompetencyAssessment.csproj|solutionrelative:dlcompetencyassessment\\blcompetencyassessment.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{088FBE3A-7854-4FBF-AEA2-7A08FA619479}|UTLCompetencyAssessment\\UTLCompetencyAssessment.csproj|c:\\users\\venka\\source\\repos\\competencyassessment\\utlcompetencyassessment\\test1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{088FBE3A-7854-4FBF-AEA2-7A08FA619479}|UTLCompetencyAssessment\\UTLCompetencyAssessment.csproj|solutionrelative:utlcompetencyassessment\\test1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B14205AD-A246-457A-B1C5-916F6EB506AB}|DLCompetencyAssessments\\DLCompetencyAssessments.csproj|c:\\users\\venka\\source\\repos\\competencyassessment\\dlcompetencyassessments\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B14205AD-A246-457A-B1C5-916F6EB506AB}|DLCompetencyAssessments\\DLCompetencyAssessments.csproj|solutionrelative:dlcompetencyassessments\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2BD68AF8-D4F8-49F4-B552-E2C3CD434CEF}|DLCompetencyAssessment\\BLCompetencyAssessment.csproj|c:\\users\\venka\\source\\repos\\competencyassessment\\dlcompetencyassessment\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2BD68AF8-D4F8-49F4-B552-E2C3CD434CEF}|DLCompetencyAssessment\\BLCompetencyAssessment.csproj|solutionrelative:dlcompetencyassessment\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B14205AD-A246-457A-B1C5-916F6EB506AB}|DLCompetencyAssessments\\DLCompetencyAssessments.csproj|c:\\users\\venka\\source\\repos\\competencyassessment\\dlcompetencyassessments\\migrations\\20250822151153_addcasestudytable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B14205AD-A246-457A-B1C5-916F6EB506AB}|DLCompetencyAssessments\\DLCompetencyAssessments.csproj|solutionrelative:dlcompetencyassessments\\migrations\\20250822151153_addcasestudytable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B14205AD-A246-457A-B1C5-916F6EB506AB}|DLCompetencyAssessments\\DLCompetencyAssessments.csproj|c:\\users\\venka\\source\\repos\\competencyassessment\\dlcompetencyassessments\\migrations\\20250829184952_updatecasestudy.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B14205AD-A246-457A-B1C5-916F6EB506AB}|DLCompetencyAssessments\\DLCompetencyAssessments.csproj|solutionrelative:dlcompetencyassessments\\migrations\\20250829184952_updatecasestudy.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B14205AD-A246-457A-B1C5-916F6EB506AB}|DLCompetencyAssessments\\DLCompetencyAssessments.csproj|c:\\users\\venka\\source\\repos\\competencyassessment\\dlcompetencyassessments\\migrations\\20250827232235_addreviewtocasestudy.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B14205AD-A246-457A-B1C5-916F6EB506AB}|DLCompetencyAssessments\\DLCompetencyAssessments.csproj|solutionrelative:dlcompetencyassessments\\migrations\\20250827232235_addreviewtocasestudy.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\venka\\source\\repos\\CompetencyAssessment\\CompetencyAssessment\\Views\\CaseStudyMapping\\Index.cshtml",
+              "RelativeDocumentMoniker": "CompetencyAssessment\\Views\\CaseStudyMapping\\Index.cshtml",
+              "ToolTip": "C:\\Users\\venka\\source\\repos\\CompetencyAssessment\\CompetencyAssessment\\Views\\CaseStudyMapping\\Index.cshtml",
+              "RelativeToolTip": "CompetencyAssessment\\Views\\CaseStudyMapping\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-05T01:28:12.294Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "CaseStudyMappingController.cs",
+              "DocumentMoniker": "C:\\Users\\venka\\source\\repos\\CompetencyAssessment\\CompetencyAssessment\\Controllers\\CaseStudyMappingController.cs",
+              "RelativeDocumentMoniker": "CompetencyAssessment\\Controllers\\CaseStudyMappingController.cs",
+              "ToolTip": "C:\\Users\\venka\\source\\repos\\CompetencyAssessment\\CompetencyAssessment\\Controllers\\CaseStudyMappingController.cs",
+              "RelativeToolTip": "CompetencyAssessment\\Controllers\\CaseStudyMappingController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-05T01:26:12.734Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "CaseStudyMappingViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\venka\\source\\repos\\CompetencyAssessment\\DLCompetencyAssessments\\Model\\CaseStudyMappingViewModel.cs",
+              "RelativeDocumentMoniker": "DLCompetencyAssessments\\Model\\CaseStudyMappingViewModel.cs",
+              "ToolTip": "C:\\Users\\venka\\source\\repos\\CompetencyAssessment\\DLCompetencyAssessments\\Model\\CaseStudyMappingViewModel.cs",
+              "RelativeToolTip": "DLCompetencyAssessments\\Model\\CaseStudyMappingViewModel.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABMAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-05T01:24:40.264Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "20250905010845_AddAssessmentCaseStudyMapAndFixCaseStudy.cs",
+              "DocumentMoniker": "C:\\Users\\venka\\source\\repos\\CompetencyAssessment\\DLCompetencyAssessments\\Migrations\\20250905010845_AddAssessmentCaseStudyMapAndFixCaseStudy.cs",
+              "RelativeDocumentMoniker": "DLCompetencyAssessments\\Migrations\\20250905010845_AddAssessmentCaseStudyMapAndFixCaseStudy.cs",
+              "ToolTip": "C:\\Users\\venka\\source\\repos\\CompetencyAssessment\\DLCompetencyAssessments\\Migrations\\20250905010845_AddAssessmentCaseStudyMapAndFixCaseStudy.cs",
+              "RelativeToolTip": "DLCompetencyAssessments\\Migrations\\20250905010845_AddAssessmentCaseStudyMapAndFixCaseStudy.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-05T01:08:45.617Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\venka\\source\\repos\\CompetencyAssessment\\CompetencyAssessment\\Program.cs",
+              "RelativeDocumentMoniker": "CompetencyAssessment\\Program.cs",
+              "ToolTip": "C:\\Users\\venka\\source\\repos\\CompetencyAssessment\\CompetencyAssessment\\Program.cs",
+              "RelativeToolTip": "CompetencyAssessment\\Program.cs",
+              "ViewState": "AgIAACwAAAAAAAAAAAAiwDkAAAA5AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-11T16:59:53.363Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "AssessmentCaseStudyMap.cs",
+              "DocumentMoniker": "C:\\Users\\venka\\source\\repos\\CompetencyAssessment\\DLCompetencyAssessments\\Model\\AssessmentCaseStudyMap.cs",
+              "RelativeDocumentMoniker": "DLCompetencyAssessments\\Model\\AssessmentCaseStudyMap.cs",
+              "ToolTip": "C:\\Users\\venka\\source\\repos\\CompetencyAssessment\\DLCompetencyAssessments\\Model\\AssessmentCaseStudyMap.cs",
+              "RelativeToolTip": "DLCompetencyAssessments\\Model\\AssessmentCaseStudyMap.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAABkAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-04T16:07:39.174Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "UserContext.cs",
+              "DocumentMoniker": "C:\\Users\\venka\\source\\repos\\CompetencyAssessment\\DLCompetencyAssessments\\Model\\UserContext.cs",
+              "RelativeDocumentMoniker": "DLCompetencyAssessments\\Model\\UserContext.cs",
+              "ToolTip": "C:\\Users\\venka\\source\\repos\\CompetencyAssessment\\DLCompetencyAssessments\\Model\\UserContext.cs",
+              "RelativeToolTip": "DLCompetencyAssessments\\Model\\UserContext.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAwwBcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-11T00:12:17.716Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "DLUserDetails.cs",
+              "DocumentMoniker": "C:\\Users\\venka\\source\\repos\\CompetencyAssessment\\DLCompetencyAssessments\\DLRepository\\DLUserDetails.cs",
+              "RelativeDocumentMoniker": "DLCompetencyAssessments\\DLRepository\\DLUserDetails.cs",
+              "ToolTip": "C:\\Users\\venka\\source\\repos\\CompetencyAssessment\\DLCompetencyAssessments\\DLRepository\\DLUserDetails.cs",
+              "RelativeToolTip": "DLCompetencyAssessments\\DLRepository\\DLUserDetails.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAuwBoAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-11T16:25:08.264Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "CaseStudy.cs",
+              "DocumentMoniker": "C:\\Users\\venka\\source\\repos\\CompetencyAssessment\\DLCompetencyAssessments\\Model\\CaseStudy.cs",
+              "RelativeDocumentMoniker": "DLCompetencyAssessments\\Model\\CaseStudy.cs",
+              "ToolTip": "C:\\Users\\venka\\source\\repos\\CompetencyAssessment\\DLCompetencyAssessments\\Model\\CaseStudy.cs",
+              "RelativeToolTip": "DLCompetencyAssessments\\Model\\CaseStudy.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAAA1wCMAAAA9AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-22T02:30:11.926Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "UserDetail.cs",
+              "DocumentMoniker": "C:\\Users\\venka\\source\\repos\\CompetencyAssessment\\DLCompetencyAssessments\\Model\\UserDetail.cs",
+              "RelativeDocumentMoniker": "DLCompetencyAssessments\\Model\\UserDetail.cs",
+              "ToolTip": "C:\\Users\\venka\\source\\repos\\CompetencyAssessment\\DLCompetencyAssessments\\Model\\UserDetail.cs",
+              "RelativeToolTip": "DLCompetencyAssessments\\Model\\UserDetail.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAAAB0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-10T03:47:13.106Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "CaseStudyViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\venka\\source\\repos\\CompetencyAssessment\\DLCompetencyAssessments\\Model\\CaseStudyViewModel.cs",
+              "RelativeDocumentMoniker": "DLCompetencyAssessments\\Model\\CaseStudyViewModel.cs",
+              "ToolTip": "C:\\Users\\venka\\source\\repos\\CompetencyAssessment\\DLCompetencyAssessments\\Model\\CaseStudyViewModel.cs",
+              "RelativeToolTip": "DLCompetencyAssessments\\Model\\CaseStudyViewModel.cs",
+              "ViewState": "AgIAABkAAAAAAAAAAAAwwB8AAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-19T00:55:41.263Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "ReviewCaseStudyController.cs",
+              "DocumentMoniker": "C:\\Users\\venka\\source\\repos\\CompetencyAssessment\\CompetencyAssessment\\Controllers\\ReviewCaseStudyController.cs",
+              "RelativeDocumentMoniker": "CompetencyAssessment\\Controllers\\ReviewCaseStudyController.cs",
+              "ToolTip": "C:\\Users\\venka\\source\\repos\\CompetencyAssessment\\CompetencyAssessment\\Controllers\\ReviewCaseStudyController.cs",
+              "RelativeToolTip": "CompetencyAssessment\\Controllers\\ReviewCaseStudyController.cs",
+              "ViewState": "AgIAABQAAAAAAAAAAAAAwBsAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-28T04:05:34.819Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Class1.cs",
+              "DocumentMoniker": "C:\\Users\\venka\\source\\repos\\CompetencyAssessment\\ULCompetencyAssessment\\Class1.cs",
+              "RelativeDocumentMoniker": "ULCompetencyAssessment\\Class1.cs",
+              "ToolTip": "C:\\Users\\venka\\source\\repos\\CompetencyAssessment\\ULCompetencyAssessment\\Class1.cs",
+              "RelativeToolTip": "ULCompetencyAssessment\\Class1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-10T03:21:55.841Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "DLCompetencyAssessments.csproj",
+              "DocumentMoniker": "C:\\Users\\venka\\source\\repos\\CompetencyAssessment\\DLCompetencyAssessments\\DLCompetencyAssessments.csproj",
+              "RelativeDocumentMoniker": "DLCompetencyAssessments\\DLCompetencyAssessments.csproj",
+              "ToolTip": "C:\\Users\\venka\\source\\repos\\CompetencyAssessment\\DLCompetencyAssessments\\DLCompetencyAssessments.csproj",
+              "RelativeToolTip": "DLCompetencyAssessments\\DLCompetencyAssessments.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-08-27T23:19:04.396Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "ReviewCaseStudyViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\venka\\source\\repos\\CompetencyAssessment\\DLCompetencyAssessments\\Model\\ReviewCaseStudyViewModel.cs",
+              "RelativeDocumentMoniker": "DLCompetencyAssessments\\Model\\ReviewCaseStudyViewModel.cs",
+              "ToolTip": "C:\\Users\\venka\\source\\repos\\CompetencyAssessment\\DLCompetencyAssessments\\Model\\ReviewCaseStudyViewModel.cs",
+              "RelativeToolTip": "DLCompetencyAssessments\\Model\\ReviewCaseStudyViewModel.cs",
+              "ViewState": "AgIAABQAAAAAAAAAAAAwwB0AAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-27T23:25:22.21Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "AccountController.cs",
+              "DocumentMoniker": "C:\\Users\\venka\\source\\repos\\CompetencyAssessment\\CompetencyAssessment\\Controllers\\AccountController.cs",
+              "RelativeDocumentMoniker": "CompetencyAssessment\\Controllers\\AccountController.cs",
+              "ToolTip": "C:\\Users\\venka\\source\\repos\\CompetencyAssessment\\CompetencyAssessment\\Controllers\\AccountController.cs",
+              "RelativeToolTip": "CompetencyAssessment\\Controllers\\AccountController.cs",
+              "ViewState": "AgIAAC4AAAAAAAAAAAAiwCcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-12T03:35:53.014Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "CompetencyAssessment.csproj",
+              "DocumentMoniker": "C:\\Users\\venka\\source\\repos\\CompetencyAssessment\\CompetencyAssessment\\CompetencyAssessment.csproj",
+              "RelativeDocumentMoniker": "CompetencyAssessment\\CompetencyAssessment.csproj",
+              "ToolTip": "C:\\Users\\venka\\source\\repos\\CompetencyAssessment\\CompetencyAssessment\\CompetencyAssessment.csproj",
+              "RelativeToolTip": "CompetencyAssessment\\CompetencyAssessment.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-08-30T17:46:56.15Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "ReviewEdit.cshtml",
+              "DocumentMoniker": "C:\\Users\\venka\\source\\repos\\CompetencyAssessment\\CompetencyAssessment\\Views\\ReviewCaseStudy\\ReviewEdit.cshtml",
+              "RelativeDocumentMoniker": "CompetencyAssessment\\Views\\ReviewCaseStudy\\ReviewEdit.cshtml",
+              "ToolTip": "C:\\Users\\venka\\source\\repos\\CompetencyAssessment\\CompetencyAssessment\\Views\\ReviewCaseStudy\\ReviewEdit.cshtml",
+              "RelativeToolTip": "CompetencyAssessment\\Views\\ReviewCaseStudy\\ReviewEdit.cshtml",
+              "ViewState": "AgIAADAAAAAAAAAAAAAAADsAAABGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-28T17:18:53.996Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "ReviewList.cshtml",
+              "DocumentMoniker": "C:\\Users\\venka\\source\\repos\\CompetencyAssessment\\CompetencyAssessment\\Views\\ReviewCaseStudy\\ReviewList.cshtml",
+              "RelativeDocumentMoniker": "CompetencyAssessment\\Views\\ReviewCaseStudy\\ReviewList.cshtml",
+              "ToolTip": "C:\\Users\\venka\\source\\repos\\CompetencyAssessment\\CompetencyAssessment\\Views\\ReviewCaseStudy\\ReviewList.cshtml",
+              "RelativeToolTip": "CompetencyAssessment\\Views\\ReviewCaseStudy\\ReviewList.cshtml",
+              "ViewState": "AgIAAFcAAAAAAAAAAAAAAF4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-28T17:16:53.89Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "CaseStudyController.cs",
+              "DocumentMoniker": "C:\\Users\\venka\\source\\repos\\CompetencyAssessment\\CompetencyAssessment\\Controllers\\CaseStudyController.cs",
+              "RelativeDocumentMoniker": "CompetencyAssessment\\Controllers\\CaseStudyController.cs",
+              "ToolTip": "C:\\Users\\venka\\source\\repos\\CompetencyAssessment\\CompetencyAssessment\\Controllers\\CaseStudyController.cs",
+              "RelativeToolTip": "CompetencyAssessment\\Controllers\\CaseStudyController.cs",
+              "ViewState": "AgIAAGAAAAAAAAAAAAAiwHYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-19T01:40:24.79Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "UserRegistrationController.cs",
+              "DocumentMoniker": "C:\\Users\\venka\\source\\repos\\CompetencyAssessment\\CompetencyAssessment\\Controllers\\UserRegistrationController.cs",
+              "RelativeDocumentMoniker": "CompetencyAssessment\\Controllers\\UserRegistrationController.cs",
+              "ToolTip": "C:\\Users\\venka\\source\\repos\\CompetencyAssessment\\CompetencyAssessment\\Controllers\\UserRegistrationController.cs",
+              "RelativeToolTip": "CompetencyAssessment\\Controllers\\UserRegistrationController.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAYwDoAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-15T18:55:42.823Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "Utility_CompetencyAssessment.cs",
+              "DocumentMoniker": "C:\\Users\\venka\\source\\repos\\CompetencyAssessment\\ULCompetencyAssessment\\Utility_CompetencyAssessment.cs",
+              "RelativeDocumentMoniker": "ULCompetencyAssessment\\Utility_CompetencyAssessment.cs",
+              "ToolTip": "C:\\Users\\venka\\source\\repos\\CompetencyAssessment\\ULCompetencyAssessment\\Utility_CompetencyAssessment.cs",
+              "RelativeToolTip": "ULCompetencyAssessment\\Utility_CompetencyAssessment.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAABYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-14T15:18:07.912Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "ChangePasswordController.cs",
+              "DocumentMoniker": "C:\\Users\\venka\\source\\repos\\CompetencyAssessment\\CompetencyAssessment\\Controllers\\ChangePasswordController.cs",
+              "RelativeDocumentMoniker": "CompetencyAssessment\\Controllers\\ChangePasswordController.cs",
+              "ToolTip": "C:\\Users\\venka\\source\\repos\\CompetencyAssessment\\CompetencyAssessment\\Controllers\\ChangePasswordController.cs",
+              "RelativeToolTip": "CompetencyAssessment\\Controllers\\ChangePasswordController.cs",
+              "ViewState": "AgIAACMAAAAAAAAAAAAgwCAAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-21T01:10:16.859Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 50,
+              "Title": "20250829184952_UpdateCaseStudy.cs",
+              "DocumentMoniker": "C:\\Users\\venka\\source\\repos\\CompetencyAssessment\\DLCompetencyAssessments\\Migrations\\20250829184952_UpdateCaseStudy.cs",
+              "RelativeDocumentMoniker": "DLCompetencyAssessments\\Migrations\\20250829184952_UpdateCaseStudy.cs",
+              "ToolTip": "C:\\Users\\venka\\source\\repos\\CompetencyAssessment\\DLCompetencyAssessments\\Migrations\\20250829184952_UpdateCaseStudy.cs",
+              "RelativeToolTip": "DLCompetencyAssessments\\Migrations\\20250829184952_UpdateCaseStudy.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-29T18:49:52.856Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\venka\\source\\repos\\CompetencyAssessment\\CompetencyAssessment\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "CompetencyAssessment\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\venka\\source\\repos\\CompetencyAssessment\\CompetencyAssessment\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "CompetencyAssessment\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACgAAACKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-13T04:49:03.088Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\venka\\source\\repos\\CompetencyAssessment\\CompetencyAssessment\\Views\\UserDetails\\Index.cshtml",
+              "RelativeDocumentMoniker": "CompetencyAssessment\\Views\\UserDetails\\Index.cshtml",
+              "ToolTip": "C:\\Users\\venka\\source\\repos\\CompetencyAssessment\\CompetencyAssessment\\Views\\UserDetails\\Index.cshtml",
+              "RelativeToolTip": "CompetencyAssessment\\Views\\UserDetails\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-11T16:58:19.724Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "MyLayout.cshtml",
+              "DocumentMoniker": "C:\\Users\\venka\\source\\repos\\CompetencyAssessment\\CompetencyAssessment\\Views\\Shared\\MyLayout.cshtml",
+              "RelativeDocumentMoniker": "CompetencyAssessment\\Views\\Shared\\MyLayout.cshtml",
+              "ToolTip": "C:\\Users\\venka\\source\\repos\\CompetencyAssessment\\CompetencyAssessment\\Views\\Shared\\MyLayout.cshtml",
+              "RelativeToolTip": "CompetencyAssessment\\Views\\Shared\\MyLayout.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAA9AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-11T21:11:20.832Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 51,
+              "Title": "20250827232235_AddReviewToCaseStudy.cs",
+              "DocumentMoniker": "C:\\Users\\venka\\source\\repos\\CompetencyAssessment\\DLCompetencyAssessments\\Migrations\\20250827232235_AddReviewToCaseStudy.cs",
+              "RelativeDocumentMoniker": "DLCompetencyAssessments\\Migrations\\20250827232235_AddReviewToCaseStudy.cs",
+              "ToolTip": "C:\\Users\\venka\\source\\repos\\CompetencyAssessment\\DLCompetencyAssessments\\Migrations\\20250827232235_AddReviewToCaseStudy.cs",
+              "RelativeToolTip": "DLCompetencyAssessments\\Migrations\\20250827232235_AddReviewToCaseStudy.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-27T23:22:36.284Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\venka\\source\\repos\\CompetencyAssessment\\CompetencyAssessment\\Views\\CaseStudy\\Create.cshtml",
+              "RelativeDocumentMoniker": "CompetencyAssessment\\Views\\CaseStudy\\Create.cshtml",
+              "ToolTip": "C:\\Users\\venka\\source\\repos\\CompetencyAssessment\\CompetencyAssessment\\Views\\CaseStudy\\Create.cshtml",
+              "RelativeToolTip": "CompetencyAssessment\\Views\\CaseStudy\\Create.cshtml",
+              "ViewState": "AgIAACoAAAAAAAAAAIBJwDsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-19T01:54:12.827Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "AssessmentDetail.cs",
+              "DocumentMoniker": "C:\\Users\\venka\\source\\repos\\CompetencyAssessment\\DLCompetencyAssessments\\Model\\AssessmentDetail.cs",
+              "RelativeDocumentMoniker": "DLCompetencyAssessments\\Model\\AssessmentDetail.cs",
+              "ToolTip": "C:\\Users\\venka\\source\\repos\\CompetencyAssessment\\DLCompetencyAssessments\\Model\\AssessmentDetail.cs",
+              "RelativeToolTip": "DLCompetencyAssessments\\Model\\AssessmentDetail.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAAwAoAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-18T21:50:45.545Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "CompetencyDetail.cs",
+              "DocumentMoniker": "C:\\Users\\venka\\source\\repos\\CompetencyAssessment\\DLCompetencyAssessments\\Model\\CompetencyDetail.cs",
+              "RelativeDocumentMoniker": "DLCompetencyAssessments\\Model\\CompetencyDetail.cs",
+              "ToolTip": "C:\\Users\\venka\\source\\repos\\CompetencyAssessment\\DLCompetencyAssessments\\Model\\CompetencyDetail.cs",
+              "RelativeToolTip": "DLCompetencyAssessments\\Model\\CompetencyDetail.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-18T21:03:56.127Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "LoginViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\venka\\source\\repos\\CompetencyAssessment\\DLCompetencyAssessments\\Model\\LoginViewModel.cs",
+              "RelativeDocumentMoniker": "DLCompetencyAssessments\\Model\\LoginViewModel.cs",
+              "ToolTip": "C:\\Users\\venka\\source\\repos\\CompetencyAssessment\\DLCompetencyAssessments\\Model\\LoginViewModel.cs",
+              "RelativeToolTip": "DLCompetencyAssessments\\Model\\LoginViewModel.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAuwAwAAAA6AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-12T03:34:02.073Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 49,
+              "Title": "20250822151153_AddCaseStudyTable.cs",
+              "DocumentMoniker": "C:\\Users\\venka\\source\\repos\\CompetencyAssessment\\DLCompetencyAssessments\\Migrations\\20250822151153_AddCaseStudyTable.cs",
+              "RelativeDocumentMoniker": "DLCompetencyAssessments\\Migrations\\20250822151153_AddCaseStudyTable.cs",
+              "ToolTip": "C:\\Users\\venka\\source\\repos\\CompetencyAssessment\\DLCompetencyAssessments\\Migrations\\20250822151153_AddCaseStudyTable.cs",
+              "RelativeToolTip": "DLCompetencyAssessments\\Migrations\\20250822151153_AddCaseStudyTable.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-22T15:11:53.78Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "Change.cshtml",
+              "DocumentMoniker": "C:\\Users\\venka\\source\\repos\\CompetencyAssessment\\CompetencyAssessment\\Views\\ChangePassword\\Change.cshtml",
+              "RelativeDocumentMoniker": "CompetencyAssessment\\Views\\ChangePassword\\Change.cshtml",
+              "ToolTip": "C:\\Users\\venka\\source\\repos\\CompetencyAssessment\\CompetencyAssessment\\Views\\ChangePassword\\Change.cshtml",
+              "RelativeToolTip": "CompetencyAssessment\\Views\\ChangePassword\\Change.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-21T01:15:38.944Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "ChangePasswordViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\venka\\source\\repos\\CompetencyAssessment\\DLCompetencyAssessments\\Model\\ChangePasswordViewModel.cs",
+              "RelativeDocumentMoniker": "DLCompetencyAssessments\\Model\\ChangePasswordViewModel.cs",
+              "ToolTip": "C:\\Users\\venka\\source\\repos\\CompetencyAssessment\\DLCompetencyAssessments\\Model\\ChangePasswordViewModel.cs",
+              "RelativeToolTip": "DLCompetencyAssessments\\Model\\ChangePasswordViewModel.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAAwBkAAABGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-21T01:07:35.854Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "20250818220658_sixth.cs",
+              "DocumentMoniker": "C:\\Users\\venka\\source\\repos\\CompetencyAssessment\\DLCompetencyAssessments\\Migrations\\20250818220658_sixth.cs",
+              "RelativeDocumentMoniker": "DLCompetencyAssessments\\Migrations\\20250818220658_sixth.cs",
+              "ToolTip": "C:\\Users\\venka\\source\\repos\\CompetencyAssessment\\DLCompetencyAssessments\\Migrations\\20250818220658_sixth.cs",
+              "RelativeToolTip": "DLCompetencyAssessments\\Migrations\\20250818220658_sixth.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-18T22:06:59.202Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\venka\\source\\repos\\CompetencyAssessment\\CompetencyAssessment\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "CompetencyAssessment\\Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\venka\\source\\repos\\CompetencyAssessment\\CompetencyAssessment\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "CompetencyAssessment\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAAwAMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-14T14:24:11.374Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\venka\\source\\repos\\CompetencyAssessment\\CompetencyAssessment\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "CompetencyAssessment\\Views\\Home\\Index.cshtml",
+              "ToolTip": "C:\\Users\\venka\\source\\repos\\CompetencyAssessment\\CompetencyAssessment\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "CompetencyAssessment\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-13T04:52:42.307Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "Login.cshtml",
+              "DocumentMoniker": "C:\\Users\\venka\\source\\repos\\CompetencyAssessment\\CompetencyAssessment\\Views\\Account\\Login.cshtml",
+              "RelativeDocumentMoniker": "CompetencyAssessment\\Views\\Account\\Login.cshtml",
+              "ToolTip": "C:\\Users\\venka\\source\\repos\\CompetencyAssessment\\CompetencyAssessment\\Views\\Account\\Login.cshtml",
+              "RelativeToolTip": "CompetencyAssessment\\Views\\Account\\Login.cshtml",
+              "ViewState": "AgIAABUAAAAAAAAAAIBJwBsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-12T04:10:51.504Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "C:\\Users\\venka\\source\\repos\\CompetencyAssessment\\CompetencyAssessment\\Views\\UserRegistration\\Details.cshtml",
+              "RelativeDocumentMoniker": "CompetencyAssessment\\Views\\UserRegistration\\Details.cshtml",
+              "ToolTip": "C:\\Users\\venka\\source\\repos\\CompetencyAssessment\\CompetencyAssessment\\Views\\UserRegistration\\Details.cshtml",
+              "RelativeToolTip": "CompetencyAssessment\\Views\\UserRegistration\\Details.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-16T22:49:11.624Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "Register.cshtml",
+              "DocumentMoniker": "C:\\Users\\venka\\source\\repos\\CompetencyAssessment\\CompetencyAssessment\\Views\\UserRegistration\\Register.cshtml",
+              "RelativeDocumentMoniker": "CompetencyAssessment\\Views\\UserRegistration\\Register.cshtml",
+              "ToolTip": "C:\\Users\\venka\\source\\repos\\CompetencyAssessment\\CompetencyAssessment\\Views\\UserRegistration\\Register.cshtml",
+              "RelativeToolTip": "CompetencyAssessment\\Views\\UserRegistration\\Register.cshtml",
+              "ViewState": "AgIAABgAAAAAAAAAAIBJwC4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-12T15:36:45.18Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "List.cshtml",
+              "DocumentMoniker": "C:\\Users\\venka\\source\\repos\\CompetencyAssessment\\CompetencyAssessment\\Views\\UserRegistration\\List.cshtml",
+              "RelativeDocumentMoniker": "CompetencyAssessment\\Views\\UserRegistration\\List.cshtml",
+              "ToolTip": "C:\\Users\\venka\\source\\repos\\CompetencyAssessment\\CompetencyAssessment\\Views\\UserRegistration\\List.cshtml",
+              "RelativeToolTip": "CompetencyAssessment\\Views\\UserRegistration\\List.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-14T22:52:03.456Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "RegisterViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\venka\\source\\repos\\CompetencyAssessment\\DLCompetencyAssessments\\Model\\RegisterViewModel.cs",
+              "RelativeDocumentMoniker": "DLCompetencyAssessments\\Model\\RegisterViewModel.cs",
+              "ToolTip": "C:\\Users\\venka\\source\\repos\\CompetencyAssessment\\DLCompetencyAssessments\\Model\\RegisterViewModel.cs",
+              "RelativeToolTip": "DLCompetencyAssessments\\Model\\RegisterViewModel.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAowA0AAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-14T17:14:40.463Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "UserDetailsController.cs",
+              "DocumentMoniker": "C:\\Users\\venka\\source\\repos\\CompetencyAssessment\\CompetencyAssessment\\Controllers\\UserDetailsController.cs",
+              "RelativeDocumentMoniker": "CompetencyAssessment\\Controllers\\UserDetailsController.cs",
+              "ToolTip": "C:\\Users\\venka\\source\\repos\\CompetencyAssessment\\CompetencyAssessment\\Controllers\\UserDetailsController.cs",
+              "RelativeToolTip": "CompetencyAssessment\\Controllers\\UserDetailsController.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAAwBkAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-11T16:41:51.449Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "IDLUserDetails.cs",
+              "DocumentMoniker": "C:\\Users\\venka\\source\\repos\\CompetencyAssessment\\DLCompetencyAssessments\\DLAbstract\\IDLUserDetails.cs",
+              "RelativeDocumentMoniker": "DLCompetencyAssessments\\DLAbstract\\IDLUserDetails.cs",
+              "ToolTip": "C:\\Users\\venka\\source\\repos\\CompetencyAssessment\\DLCompetencyAssessments\\DLAbstract\\IDLUserDetails.cs",
+              "RelativeToolTip": "DLCompetencyAssessments\\DLAbstract\\IDLUserDetails.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwA0AAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-11T16:25:32.77Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\venka\\source\\repos\\CompetencyAssessment\\CompetencyAssessment\\appsettings.json",
+              "RelativeDocumentMoniker": "CompetencyAssessment\\appsettings.json",
+              "ToolTip": "C:\\Users\\venka\\source\\repos\\CompetencyAssessment\\CompetencyAssessment\\appsettings.json",
+              "RelativeToolTip": "CompetencyAssessment\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-08-12T14:35:53.042Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "appsettings.Development.json",
+              "DocumentMoniker": "C:\\Users\\venka\\source\\repos\\CompetencyAssessment\\CompetencyAssessment\\appsettings.Development.json",
+              "RelativeDocumentMoniker": "CompetencyAssessment\\appsettings.Development.json",
+              "ToolTip": "C:\\Users\\venka\\source\\repos\\CompetencyAssessment\\CompetencyAssessment\\appsettings.Development.json",
+              "RelativeToolTip": "CompetencyAssessment\\appsettings.Development.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-08-12T20:38:54.946Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "BLUserManagement.cs",
+              "DocumentMoniker": "C:\\Users\\venka\\source\\repos\\CompetencyAssessment\\DLCompetencyAssessment\\BLCAssessment\\BLCABusiness\\BLUserManagement.cs",
+              "RelativeDocumentMoniker": "DLCompetencyAssessment\\BLCAssessment\\BLCABusiness\\BLUserManagement.cs",
+              "ToolTip": "C:\\Users\\venka\\source\\repos\\CompetencyAssessment\\DLCompetencyAssessment\\BLCAssessment\\BLCABusiness\\BLUserManagement.cs",
+              "RelativeToolTip": "DLCompetencyAssessment\\BLCAssessment\\BLCABusiness\\BLUserManagement.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-10T03:43:44.385Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 45,
+              "Title": "BLCompetencyAssessment.csproj",
+              "DocumentMoniker": "C:\\Users\\venka\\source\\repos\\CompetencyAssessment\\DLCompetencyAssessment\\BLCompetencyAssessment.csproj",
+              "RelativeDocumentMoniker": "DLCompetencyAssessment\\BLCompetencyAssessment.csproj",
+              "ToolTip": "C:\\Users\\venka\\source\\repos\\CompetencyAssessment\\DLCompetencyAssessment\\BLCompetencyAssessment.csproj",
+              "RelativeToolTip": "DLCompetencyAssessment\\BLCompetencyAssessment.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-08-10T03:29:13.787Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 46,
+              "Title": "Test1.cs",
+              "DocumentMoniker": "C:\\Users\\venka\\source\\repos\\CompetencyAssessment\\UTLCompetencyAssessment\\Test1.cs",
+              "RelativeDocumentMoniker": "UTLCompetencyAssessment\\Test1.cs",
+              "ToolTip": "C:\\Users\\venka\\source\\repos\\CompetencyAssessment\\UTLCompetencyAssessment\\Test1.cs",
+              "RelativeToolTip": "UTLCompetencyAssessment\\Test1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-10T03:16:07.153Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 47,
+              "Title": "Class1.cs",
+              "DocumentMoniker": "C:\\Users\\venka\\source\\repos\\CompetencyAssessment\\DLCompetencyAssessments\\Class1.cs",
+              "RelativeDocumentMoniker": "DLCompetencyAssessments\\Class1.cs",
+              "ToolTip": "C:\\Users\\venka\\source\\repos\\CompetencyAssessment\\DLCompetencyAssessments\\Class1.cs",
+              "RelativeToolTip": "DLCompetencyAssessments\\Class1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-10T03:08:30.496Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 48,
+              "Title": "Class1.cs",
+              "DocumentMoniker": "C:\\Users\\venka\\source\\repos\\CompetencyAssessment\\DLCompetencyAssessment\\Class1.cs",
+              "RelativeDocumentMoniker": "DLCompetencyAssessment\\Class1.cs",
+              "ToolTip": "C:\\Users\\venka\\source\\repos\\CompetencyAssessment\\DLCompetencyAssessment\\Class1.cs",
+              "RelativeToolTip": "DLCompetencyAssessment\\Class1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-10T03:06:59.526Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

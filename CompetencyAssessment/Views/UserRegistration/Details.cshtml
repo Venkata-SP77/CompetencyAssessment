@@ -1,0 +1,31 @@
+﻿@model DLCompetencyAssessments.Model.RegisterViewModel
+@{
+    ViewData["Title"] = "Details";
+}
+@if (TempData["Message"] != null)
+{
+    <div class="alert alert-success">
+        @TempData["Message"]
+    </div>
+}
+@if (TempData["Error"] != null)
+{
+    <div class="alert alert-danger">
+        @TempData["Error"]
+    </div>
+}
+<h1>Details</h1>
+<div>
+    <p><strong>User ID:</strong> @Model.UserID</p>
+    <p><strong>Name:</strong> @Model.Name</p>
+    <p><strong>Emp ID:</strong> @Model.EmpID</p>
+    <p><strong>Email:</strong> @Model.Email</p>
+    <p><strong>Designation ID:</strong> @Model.DesignationID</p>
+    <p><strong>Is Active:</strong> @(Model.IsActive ? "Yes" : "No")</p>
+</div>
+
+<div>
+    <a asp-action="Register">Back to Register</a>
+    <a asp-action="List">View All Users</a>
+</div>
+

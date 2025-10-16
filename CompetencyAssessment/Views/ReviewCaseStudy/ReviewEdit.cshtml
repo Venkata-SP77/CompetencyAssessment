@@ -1,0 +1,67 @@
+﻿@model DLCompetencyAssessments.Model.ReviewCaseStudyViewModel
+
+@{
+    ViewData["Title"] = "Review Case Study";
+}
+
+<h2>Review Case Study</h2>
+
+<form asp-action="Review" method="post">
+    @Html.AntiForgeryToken()
+
+    <!-- Hidden ID -->
+    <input type="hidden" asp-for="ID" />
+
+    <div class="form-group">
+        <label>Assessment</label>
+        <input type="text" class="form-control" value="@Model.AssessmentId" disabled />
+    </div>
+
+    <div class="form-group">
+        <label>Case Study</label>
+        <textarea class="form-control" rows="4" disabled>@Model.CaseStudyText</textarea>
+    </div>
+
+    <div class="form-group">
+        <label>Solution 1</label>
+        <input type="text" class="form-control" value="@Model.Solution1" disabled />
+        <small>Competency: @Model.Solution1CompetencyId</small>
+    </div>
+
+    <div class="form-group">
+        <label>Solution 2</label>
+        <input type="text" class="form-control" value="@Model.Solution2" disabled />
+        <small>Competency: @Model.Solution2CompetencyId</small>
+    </div>
+
+    <div class="form-group">
+        <label>Solution 3</label>
+        <input type="text" class="form-control" value="@Model.Solution3" disabled />
+        <small>Competency: @Model.Solution3CompetencyId</small>
+    </div>
+
+    <div class="form-group">
+        <label>Solution 4</label>
+        <input type="text" class="form-control" value="@Model.Solution4" disabled />
+        <small>Competency: @Model.Solution4CompetencyId</small>
+    </div>
+
+    <div class="form-group mt-3">
+        <label asp-for="ReviewComment"></label>
+        <textarea asp-for="ReviewComment" class="form-control" rows="3"></textarea>
+        <span asp-validation-for="ReviewComment" class="text-danger"></span>
+    </div>
+
+    <div class="form-check">
+        <input asp-for="IsReviewed" class="form-check-input" />
+        <label asp-for="IsReviewed" class="form-check-label">Mark as Reviewed</label>
+    </div>
+
+    <button type="submit" class="btn btn-success">Save Review</button>
+</form>
+
+@section Scripts {
+    @{
+        await Html.RenderPartialAsync("_ValidationScriptsPartial");
+    }
+}

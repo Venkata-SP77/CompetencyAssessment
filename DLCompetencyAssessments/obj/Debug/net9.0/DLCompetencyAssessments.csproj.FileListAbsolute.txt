@@ -1,0 +1,17 @@
+C:\Users\venka\source\repos\CompetencyAssessment\DLCompetencyAssessments\bin\Debug\net9.0\DLCompetencyAssessments.deps.json
+C:\Users\venka\source\repos\CompetencyAssessment\DLCompetencyAssessments\bin\Debug\net9.0\DLCompetencyAssessments.dll
+C:\Users\venka\source\repos\CompetencyAssessment\DLCompetencyAssessments\bin\Debug\net9.0\DLCompetencyAssessments.pdb
+C:\Users\venka\source\repos\CompetencyAssessment\DLCompetencyAssessments\obj\Debug\net9.0\DLCompetencyAssessments.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\venka\source\repos\CompetencyAssessment\DLCompetencyAssessments\obj\Debug\net9.0\DLCompetencyAssessments.AssemblyInfoInputs.cache
+C:\Users\venka\source\repos\CompetencyAssessment\DLCompetencyAssessments\obj\Debug\net9.0\DLCompetencyAssessments.AssemblyInfo.cs
+C:\Users\venka\source\repos\CompetencyAssessment\DLCompetencyAssessments\obj\Debug\net9.0\DLCompetencyAssessments.csproj.CoreCompileInputs.cache
+C:\Users\venka\source\repos\CompetencyAssessment\DLCompetencyAssessments\obj\Debug\net9.0\DLCompetencyAssessments.dll
+C:\Users\venka\source\repos\CompetencyAssessment\DLCompetencyAssessments\obj\Debug\net9.0\refint\DLCompetencyAssessments.dll
+C:\Users\venka\source\repos\CompetencyAssessment\DLCompetencyAssessments\obj\Debug\net9.0\DLCompetencyAssessments.pdb
+C:\Users\venka\source\repos\CompetencyAssessment\DLCompetencyAssessments\obj\Debug\net9.0\ref\DLCompetencyAssessments.dll
+C:\Users\venka\source\repos\CompetencyAssessment\DLCompetencyAssessments\bin\Debug\net9.0\ULCompetencyAssessment.dll
+C:\Users\venka\source\repos\CompetencyAssessment\DLCompetencyAssessments\bin\Debug\net9.0\ULCompetencyAssessment.pdb
+C:\Users\venka\source\repos\CompetencyAssessment\DLCompetencyAssessments\obj\Debug\net9.0\DLCompetencyAssessments.csproj.AssemblyReference.cache
+C:\Users\venka\source\repos\CompetencyAssessment\DLCompetencyAssessments\obj\Debug\net9.0\DLCompet.F1FEEB31.Up2Date
+C:\Users\venka\source\repos\CompetencyAssessment\DLCompetencyAssessments\bin\Debug\net9.0\DLCompetencyAssessments.runtimeconfig.json
+C:\Users\venka\source\repos\CompetencyAssessment\DLCompetencyAssessments\obj\Debug\net9.0\DLCompetencyAssessments.genruntimeconfig.cache

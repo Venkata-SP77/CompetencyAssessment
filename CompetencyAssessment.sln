@@ -1,0 +1,63 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36401.2 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CompetencyAssessment", "CompetencyAssessment\CompetencyAssessment.csproj", "{135FF1AC-D9CE-4523-B939-3427F0B5CCEA}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "BL", "BL", "{02EA681E-C7D8-13C7-8484-4AC65E1B71E8}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BLCompetencyAssessment", "DLCompetencyAssessment\BLCompetencyAssessment.csproj", "{2BD68AF8-D4F8-49F4-B552-E2C3CD434CEF}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "DL", "DL", "{82962A40-7029-41F3-BFC6-ABF4E87D104C}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DLCompetencyAssessments", "DLCompetencyAssessments\DLCompetencyAssessments.csproj", "{B14205AD-A246-457A-B1C5-916F6EB506AB}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "UL", "UL", "{FBCC1C99-DE33-41D6-A30E-ABD8DD026D21}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "UTL", "UTL", "{C64BFB91-493B-499B-BBD2-313B80795FC7}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "UTLCompetencyAssessment", "UTLCompetencyAssessment\UTLCompetencyAssessment.csproj", "{088FBE3A-7854-4FBF-AEA2-7A08FA619479}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ULCompetencyAssessment", "ULCompetencyAssessment\ULCompetencyAssessment.csproj", "{D12551AA-7A78-46B7-BC7B-8CF7249292B2}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{135FF1AC-D9CE-4523-B939-3427F0B5CCEA}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{135FF1AC-D9CE-4523-B939-3427F0B5CCEA}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{135FF1AC-D9CE-4523-B939-3427F0B5CCEA}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{135FF1AC-D9CE-4523-B939-3427F0B5CCEA}.Release|Any CPU.Build.0 = Release|Any CPU
+		{2BD68AF8-D4F8-49F4-B552-E2C3CD434CEF}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{2BD68AF8-D4F8-49F4-B552-E2C3CD434CEF}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{2BD68AF8-D4F8-49F4-B552-E2C3CD434CEF}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{2BD68AF8-D4F8-49F4-B552-E2C3CD434CEF}.Release|Any CPU.Build.0 = Release|Any CPU
+		{B14205AD-A246-457A-B1C5-916F6EB506AB}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B14205AD-A246-457A-B1C5-916F6EB506AB}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B14205AD-A246-457A-B1C5-916F6EB506AB}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B14205AD-A246-457A-B1C5-916F6EB506AB}.Release|Any CPU.Build.0 = Release|Any CPU
+		{088FBE3A-7854-4FBF-AEA2-7A08FA619479}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{088FBE3A-7854-4FBF-AEA2-7A08FA619479}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{088FBE3A-7854-4FBF-AEA2-7A08FA619479}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{088FBE3A-7854-4FBF-AEA2-7A08FA619479}.Release|Any CPU.Build.0 = Release|Any CPU
+		{D12551AA-7A78-46B7-BC7B-8CF7249292B2}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{D12551AA-7A78-46B7-BC7B-8CF7249292B2}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{D12551AA-7A78-46B7-BC7B-8CF7249292B2}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{D12551AA-7A78-46B7-BC7B-8CF7249292B2}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{2BD68AF8-D4F8-49F4-B552-E2C3CD434CEF} = {02EA681E-C7D8-13C7-8484-4AC65E1B71E8}
+		{B14205AD-A246-457A-B1C5-916F6EB506AB} = {82962A40-7029-41F3-BFC6-ABF4E87D104C}
+		{088FBE3A-7854-4FBF-AEA2-7A08FA619479} = {C64BFB91-493B-499B-BBD2-313B80795FC7}
+		{D12551AA-7A78-46B7-BC7B-8CF7249292B2} = {FBCC1C99-DE33-41D6-A30E-ABD8DD026D21}
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {C93E0587-EDE1-4805-BDE6-515A16A146A2}
+	EndGlobalSection
+EndGlobal
